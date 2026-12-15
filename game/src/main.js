@@ -166,7 +166,7 @@ function draw(t) {
   text(`Score ${mode === "end" ? totalScore : score}`, 1005, 49, 24, "#9be15d");
   pill(1100, 20, 144, 58);
   text(`💡 ${hintsLeft}  ✗ ${mistakes}`, 1172, 49, 24, "#ffffff");
-  text("Click a difference on either picture · H hint · R restart · P pause · M mute", 640, 676, 19, "#aeb8e8");
+  text("Tap a difference on either picture to ring it · H hint · R restart · P pause · M mute", 640, 676, 19, "#aeb8e8");
   text(`Level ${level + 1} of 3`, 640, 704, 16, "#7f8ac0");
 
   drawScene(ctx, level, PANELS[0].x, PANELS[0].y, PANELS[0].w, PANELS[0].h, false, t);
