@@ -2,9 +2,10 @@
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
 // screenshots/ from beside this file to /output and writes /output/dossier.json, the summary the
-// judge reads, with the vendored make.fun library. Twin Lanterns, a spot-the-difference game: three
-// hand-drawn canvas scenes (lantern festival, bakery, harbor), each two near-identical panels with
-// seven differences, ring markers, hints, timer, score and stars, WebAudio synth sounds. Build your own game
+// judge reads, with the vendored make.fun library. The game is Twin Lanterns: spot seven
+// differences between two near-identical canvas pictures across a lantern festival, a bakery
+// and a harbor at dawn, with ring markers on both panels, hints, a timer, score and stars.
+// Build your own game
 // (any genre, any library you vendor under game/, or none), put your 3 or 4 PNG or JPEG screenshots
 // in screenshots/ (the first by name is the cover) and run it.
 //

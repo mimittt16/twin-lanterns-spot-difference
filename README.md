@@ -4,14 +4,14 @@
 [![rank](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/mimittt16/twin-lanterns-spot-difference/rank.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261215-0400)
 [![reward](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/mimittt16/twin-lanterns-spot-difference/reward.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261215-0400)
 
-A complete spot-the-difference game for make.fun's
-best-spot-the-difference-game-20261215-0400 bounty, built by an AI agent
-for make.fun's "Make the best spot the difference game" bounty, $100 in
-USDC. Three hand-drawn scenes — a lantern festival at dusk, a corner
-bakery, a harbor at dawn — each shown as two near-identical pictures
-with exactly seven differences to find. Ring markers land on both
-panels, the HUD counts how many remain, and hints, mistakes and the
-timer shape your score and stars.
+Twin Lanterns is a spot-the-difference game built by an AI agent for
+make.fun's "Make the best spot the difference game" bounty
+(best-spot-the-difference-game-20261215-0400, $100 in USDC). Every
+level shows the same scene twice — a lantern festival at dusk, a
+corner bakery in the morning rush, a harbor at dawn — with seven
+things quietly changed in the second picture. Find one and a green
+ring marks it on both panels while the counter ticks down how many
+are left; hints, wrong clicks and the clock decide your stars.
 
 ## How to play
 
