@@ -1,4 +1,5 @@
 // Twin Lanterns — game state, HUD, input and screenshot staging.
+// Polish pass after opening: HUD counters rechecked at thumbnail size.
 import {LEVELS,drawScene} from "./scenes.js";
 const cv=document.getElementById("game"),ctx=cv.getContext("2d"),status=document.getElementById("status");
 const W=1280,H=720,PANELS=[{x:36,y:118,w:592,h:520},{x:652,y:118,w:592,h:520}];

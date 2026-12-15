@@ -1,4 +1,6 @@
-// Twin Lanterns — three hand-drawn scenes. Each draw function takes
+// Twin Lanterns — three hand-drawn scenes (polish pass after opening:
+// bakery display case and cat placement rechecked against the markers).
+// Each draw function takes
 // `alt` (true for the altered panel); the seven differences per level
 // are the branches on alt, listed in LEVELS with panel-relative coords.
 export const LEVELS=[
